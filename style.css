@@ -1,0 +1,19 @@
+body {
+  display: flex;
+  justify-content: center; /* căn ngang giữa */
+  align-items: center;     /* căn dọc giữa */
+  height: 100vh;           /* full chiều cao màn hình */
+  margin: 0;
+  background: #f5f5f5;
+}
+
+a img {
+  max-width: 400px;
+  border-radius: 10px;  
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+a img:hover {
+  transform: scale(1.05);
+}
